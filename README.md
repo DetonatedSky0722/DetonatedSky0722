@@ -4,7 +4,7 @@ Facta non verba.** — Building strong foundations in web development, full-stac
 
 ## 🚀 What I'm Working On
 
-* 🌐 **Frontend & UI Basics:** Building clean layouts, responsive pages, and interactive features using HTML, CSS, Bootstrap, JavaScript, and jQuery.
+* 🌐 **Frontend & UI Basics:** Building clean layouts, responsive pages, and interactive features using HTML, CSS, Bootstrap, JavaScript, and.
 * ⚙️ **Backend & Database:** Practicing server logic, routing, templates, and database operations with Node.js, Express.js, Handlebars (`hbs`), and MongoDB.
 * 💻 **Core Coding & Computing Book:** Practicing foundational programming in C and maintaining structured notes in my Computing Book.
 
