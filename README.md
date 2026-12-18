@@ -42,9 +42,9 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
 * 📖 **Programming Basics & Computing Book:** Practicing C fundamentals and documenting clear concepts in my Computing Book.
 * 🔀 **Version Control & Workflows:** Regular commits and workflow practice on Git, GitHub, and GitLab.
 ### 🛠️ Skills & Technologies
-  
-or=white)
 
 <img width="57" height="28" alt="image" src="https://github.com/user-attachments/assets/25a9e6d1-c684-4e66-99d8-8c2ae2d39a7d" />
 <img width="127" height="28" alt="image" src="https://github.com/user-attachments/assets/31978722-a8ba-4e88-b8dc-0c84eaad227a" />
+<img width="57" height="28" alt="image" src="https://github.com/user-attachments/assets/c7ae3714-411f-4ebb-af8b-7719578bd8e5" />
+
 
