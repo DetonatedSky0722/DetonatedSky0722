@@ -1,5 +1,6 @@
 ## 👋 About Me
-I'm Adwaith M Krishnan, based in Kochi, Kerala, learning coding step by step toward becoming a Full-Stack Developer while working on web basics, backend workflows, and structured study notes.
+I'm ADWAITH.M.KRISHNAN
+, based in Kochi, Kerala, learning coding step by step toward becoming a Full-Stack Developer while working on web basics, backend workflows, and structured study notes.
 Facta non verba.** — Building strong foundations in web development, full-stack technologies, and clean daily coding habits.
 
 ## 🚀 What I'm Working On
