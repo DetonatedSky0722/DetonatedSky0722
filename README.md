@@ -25,7 +25,7 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
 
 ## 🚀 What I'm Working On
 
-* 🌐 **Frontend & UI Basics:** Building clean layouts, responsive pages, and interactive features using HTML, CSS, Bootstrap, JavaScript, and jQuery.
+* 🌐 **Frontend & UI Basics:** Building clean layouts, responsive pages, and interactive features using HTML, CSS, Bootstrap, JavaScript, and jQuery,Express.Js.
 * ⚙️ **Backend & Database:** Practicing server logic, routing, templates, and database operations with Node.js, Express.js, Handlebars (`hbs`), and MongoDB.
 * 💻 **Core Coding & Computing Book:** Practicing foundational programming in C and maintaining structured notes in my Computing Book.
 
