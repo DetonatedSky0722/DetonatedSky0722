@@ -42,13 +42,7 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
 * 📖 **Programming Basics & Computing Book:** Practicing C fundamentals and documenting clear concepts in my Computing Book.
 * 🔀 **Version Control & Workflows:** Regular commits and workflow practice on Git, GitHub, and GitLab.
 ### 🛠️ Skills & Technologies
-   <a href="mailto:detonatorsky0722@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
-   <a href="https://www.linkedin.com/in/drakvalhublogistics/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+  
 
 
 
@@ -67,6 +61,13 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
 </p>
+ <a href="mailto:detonatorsky0722@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+
+   <a href="https://www.linkedin.com/in/drakvalhublogistics/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
 
 
