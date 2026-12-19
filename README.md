@@ -62,12 +62,19 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
 </p>
-    
+    <a href="https://www.instagram.com/disintegrated_sky/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+  
+    <a href="https://x.com/Detonated_sky" target="_blank">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+
    <a href="https://leetcode.com/u/detonatedsky0722"/>
    <a href="https://www.linkedin.com/in/drakvalhublogistics/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />  
 </a>
-<img <a>Gmail</a>detonator.sky0722@gmail.com"/>
+
 </a>
 <a href="https://x.com/Detonated_sky" target="_blank">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
