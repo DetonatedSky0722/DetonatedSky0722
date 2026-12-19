@@ -62,7 +62,7 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
 </p>
- <a href="mailto:detonatorsky0722@gmail.com">
+    
    <a href="https://leetcode.com/u/detonatedsky0722"/>
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
