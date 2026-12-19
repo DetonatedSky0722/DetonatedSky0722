@@ -9,9 +9,10 @@ I'm **ADWAITH M KRISHNA**, based in Kochi, Kerala, learning coding step by step 
 
 ### 🚀 What I'm Working On
 
-* 🌐 **Frontend & UI Basics:** Building clean layouts, responsive pages, and interactive features using HTML, CSS, Bootstrap, JavaScript, and jQuery.
-* ⚙️ **Backend & Database:** Practicing server logic, routing, templates, and database operations with Node.js, Express.js, Handlebars (`hbs`), and MongoDB.
+* 🌐 **Frontend & UI Basics:** Clean layouts, responsive pages, and UI using HTML, CSS, Bootstrap, JS, and jQuery.
+* ⚙️ **Backend & Database:** Server logic, routing, templates, and DB operations with Node.js, Express.js, Handlebars (`hbs`), and MongoDB.
 * 📘 **Core Coding & Computing Book:** Practicing foundational programming in C and maintaining structured notes in my Computing Book.
+
 
 ---
 
