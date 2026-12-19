@@ -79,6 +79,10 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
 </a>
 
 </a>
+<a href="https://leetcode.com/u/detonatedsky0722/" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+
 
 
 
