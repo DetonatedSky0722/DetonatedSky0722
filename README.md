@@ -64,13 +64,11 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
 </p>
     
    <a href="https://leetcode.com/u/detonatedsky0722"/>
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
    <a href="https://www.linkedin.com/in/drakvalhublogistics/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />  
 </a>
-
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
 <a href="https://x.com/Detonated_sky" target="_blank">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
