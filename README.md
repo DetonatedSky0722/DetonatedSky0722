@@ -63,4 +63,3 @@ I'm **ADWAITH M KRISHNA**, based in Kochi, Kerala, learning coding step by step 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drakvalhublogistics)
 ```
 
-* **ശ്രദ്ധിക്കാൻ:** സ്റ്റാറ്റ്സ് ഇമേജുകൾ സേവ് ചെയ്ത ശേഷം പ്രൊഫൈലിൽ ലോഡ് ആയി വരുന്നില്ലെങ്കിൽ (പബ്ലിക് സർവറുകൾ ചിലപ്പോൾ സ്ലോ ആകുകയോ റെസ്പോൺസ് ചെയ്യാതിരിക്കുകയോ ചെയ്യാം), ആ രണ്ട് ലൈൻ മാത്രം ഒഴിവാക്കി ബാക്കി ഭാഗം നിലനിർത്താവുന്നതാണ്. സോഷ്യൽ ലിങ്കുകളുടെ URL-കൾ നിങ്ങളുടെ യഥാർത്ഥ പ്രൊഫൈൽ ലിങ്കുകൾ തന്നെയാണോ എന്ന് ഒരിക്കൽ കൂടി നോക്കി ഉറപ്പാക്കുക.
