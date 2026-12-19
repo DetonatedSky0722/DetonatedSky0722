@@ -80,7 +80,7 @@ I'm Adwaith M Krishna, based in Kochi, Kerala, learning coding step by step towa
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
 
-<a href="https://www.instagram.com/disintegrated_sky/" target="_blank">
+
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 
