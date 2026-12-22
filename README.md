@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=FF6A00&height=180&section=header&text=ADWAITH%20M%20KRISHNA&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=FF6A00&height=180&section=header&text=ADWAITH%20M%20KRISHNAN&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=16" width="100%"/>
 </div>
 
 <div align="center">
