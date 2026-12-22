@@ -64,6 +64,3 @@ I'm **ADWAITH M KRISHNA**, based in Kochi, Kerala, learning coding step by step 
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Detonated_sky)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drakvalhublogistics)
 ```
-
-
-
