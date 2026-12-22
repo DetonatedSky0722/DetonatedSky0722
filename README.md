@@ -54,9 +54,6 @@ I'm **ADWAITH M KRISHNA**, based in Kochi, Kerala, learning coding step by step 
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DetonatedSky0722&show_icons=true&theme=dark)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DetonatedSky0722&layout=compact&theme=dark)
-
----
-
 ### 🔗 Connect With Me
 
 [![Instagram](https://img.shields.io/badge/Instagram-nondual__terminator-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nondual_terminator/)
