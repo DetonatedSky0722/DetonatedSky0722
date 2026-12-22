@@ -1,15 +1,16 @@
 <table>
   <tr>
+    <td align="center" valign="middle" width="220">
+      <img src="./24bdbc6a-be62-4116-b34e-32810037cde0.jpg" alt="DRAKVAL HUB LOGISTICS" width="180" style="border-radius: 50%;" />
+    </td>
     <td align="left" valign="middle">
       <a href="https://git.io/typing-svg">
         <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1000&pause=400&color=FF6A00&center=false&vCenter=true&width=650&lines=ADWAITH+M+KRISHNA;Full+Stack+Developer;MERN+Stack+Specialist;ADWAITH+M+KRISHNA;MERN+Stack+%7C+HTML+CSS+JS+Node+Express+MongoDB" alt="Typing SVG" />
       </a>
     </td>
-    <td align="center" valign="middle" width="220">
-      <img src="PASTE_IMAGE_URL_HERE" alt="DRAKVAL HUB LOGISTICS" width="180" style="border-radius: 50%;" />
-    </td>
   </tr>
 </table>
+
 
 
   <a href="https://git.io/typing-svg">
