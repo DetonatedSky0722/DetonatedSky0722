@@ -48,8 +48,6 @@ I'm **ADWAITH M KRISHNA**, based in Kochi, Kerala, learning coding step by step 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
----
-
 ### 📊 GitHub Stats & Most Used Languages
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DetonatedSky0722&show_icons=true&theme=dark)
@@ -60,4 +58,4 @@ I'm **ADWAITH M KRISHNA**, based in Kochi, Kerala, learning coding step by step 
 
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Detonated_sky)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drakvalhublogistics)
-```
+
