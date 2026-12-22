@@ -1,6 +1,21 @@
 
         
- <img src="PASTE_IMAGE_URL_HERE" alt="DRAKVAL HUB LOGISTICS" width="200" />
+ <div align="center">
+  <table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+      <!-- ഇടതുവശത്ത് ഓറഞ്ച് വേവ് ബാനറും ടൈപ്പിംഗ് ടെക്സ്റ്റും -->
+      <td width="72%" align="left" valign="middle" style="background: #0d1117; border: none; padding: 10px;">
+        <img src="https://capsule-render.vercel.app/api?type=wave&color=FF6A00&height=180&section=header&text=ADWAITH%20M%20KRISHNA&fontSize=36&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=16" width="100%"/><br/>
+        <div align="center" style="margin-top: 10px;">
+          <a href="https://git.io/typing-svg">
+            <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1000&pause=400&color=FF6A00&center=true&vCenter=true&width=550&lines=ADWAITH+M+KRISHNA;Full+Stack+Developer;MERN+Stack+Specialist;ADWAITH+M+KRISHNA;MERN+Stack+%7C+HTML+CSS+JS+Node+Express+MongoDB" alt="Typing SVG" />
+          </a>
+        </div>
+      </td>
+      <td width="28%" align="center" valign="middle" style="background: #0d1117; border: none; padding: 10px;">
+        <img src="PASTE_IMAGE_URL_HERE" alt="DRAKVAL HUB LOGISTICS" width="200" />
+
+
 
 
   <a href="https://git.io/typing-svg">
