@@ -1,6 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=FF6A00&height=180&section=header&text=ADWAITH%20M%20KRISHNAN&fontSize=38&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11&height=220&section=header&text=ADWAITH%20M%20KRISHNA&fontSize=42&fontColor=FFFFFF&fontAlignY=36&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=18" width="100%"/>
 </div>
+
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1000&pause=400&color=FF6A00&center=true&vCenter=true&width=750&lines=ADWAITH+M+KRISHNA;Full+Stack+Developer;MERN+Stack+Specialist;ADWAITH+M+KRISHNA;MERN+Stack+%7C+HTML+CSS+JS+Node+Express+MongoDB" alt="Typing SVG" />
+  </a>
+</div>
+
 
 <div align="center">
   <a href="https://git.io/typing-svg">
