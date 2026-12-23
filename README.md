@@ -14,7 +14,7 @@
 
 ### 👋 About Me
 
-I'm **ADWAITH M KRISHNA**, based in Kochi, Kerala, learning coding step by step toward becoming a Full-Stack Developer while working on web basics, backend workflows, and structured study notes. *Facta non verba.* — Building strong foundations in web development, full-stack technologies, and clean daily coding habits.
+I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step toward becoming a Full-Stack Developer while working on web basics, backend workflows, and structured study notes. *Facta non verba.* — Building strong foundations in web development, full-stack technologies, and clean daily coding habits.
 
 ---
 
