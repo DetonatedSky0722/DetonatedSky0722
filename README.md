@@ -58,6 +58,10 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+<a href="https://leetcode.com/u/detonatedsky0722/" target="_blank">
+  <img src="https://leetcard.jacoblin.cool/detonatedsky0722?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+</a>
+
 
 ### 📊 GitHub Stats & Most Used Languages
 
