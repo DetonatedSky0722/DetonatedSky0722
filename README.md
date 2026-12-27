@@ -64,7 +64,7 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
 
 ## 🔗 Connect With Me
 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nondual_terminator/)
+[![Instagram](https://www.instagram.com/nondual_terminator/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drakvalhublogistics/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Detonated_sky)
 
