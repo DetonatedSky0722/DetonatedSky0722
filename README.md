@@ -1,8 +1,3 @@
-ക്ഷമിക്കണം, GitHub-ലെ `shields.io` ബാഡ്ജുകളിൽ `data:image/svg+xml;base64,...` എന്ന ഫോർമാറ്റ് സുരക്ഷാ കാരണങ്ങളാൽ GitHub ബ്ലോക്ക് ചെയ്യുന്നതിനാലാണ് ലോഗോ കാണാതിരുന്നത്. 
-
-ബാഡ്ജിന്റെ ഒപ്പം തന്നെ നിങ്ങൾ നൽകിയ LinkedIn `in` ലോഗോ സ്ക്രീൻഷോട്ടിനനുസരിച്ച് (`image_ba8499.png`) നേരിട്ട് കാണുന്ന രീതിയിൽ മാറ്റി, ബാക്കി ഒരു മാറ്റവും വരുത്താതെ പൂർണ്ണമായ `README.md` കോഡ് താഴെ നൽകുന്നു[cite: 15, 16]:
-
-```markdown
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1800&pause=400&color=FF6A00&center=true&vCenter=true&width=750&lines=ADWAITH+M+KRISHNAN;MERN+Stack+%7C+HTML+CSS+JS+Node+Express+MongoDB;Full-Stack+Developer+%7C+Web+%26+Backend+Builder;ADWAITH+M+KRISHNAN" alt="Typing SVG" />
@@ -71,10 +66,6 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
 ## 🔗 Connect With Me
 
 [![Instagram](https://img.shields.io/badge/NONDUAL__TERMINATOR-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nondual_terminator/)
-<a href="https://www.linkedin.com/in/drakvalhublogistics/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn Logo" /></a>
-[![LinkedIn](https://img.shields.io/badge/DRAKVALHUBLOGISTICS-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/drakvalhublogistics/)
+<a href="https://www.linkedin.com/in/drakvalhublogistics/"><img src="https://img.shields.io/badge/DRAKVALHUBLOGISTICS-0A66C2?style=for-the-badge" alt="LinkedIn" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn" /></a>
 [![X](https://img.shields.io/badge/DETONATED__SKY-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Detonated_sky)
 [![GitHub](https://img.shields.io/badge/DETONATEDSKY0722-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DetonatedSky0722)
-```
-
-ഇത് Commit ചെയ്താൽ നീല സ്ക്വയറിലെ **in** ലോഗോയും ഒപ്പം `DRAKVALHUBLOGISTICS` ബാഡ്ജും വ്യക്തമായി കാണും.
