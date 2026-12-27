@@ -1,49 +1,40 @@
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1000&pause=400&color=FF6A00&center=true&vCenter=true&width=750&lines=ADWAITH+M+KRISHNA;Full+Stack+Developer;MERN+Stack+Specialist;ADWAITH+M+KRISHNA;MERN+Stack+%7C+HTML+CSS+JS+Node+Express+MongoDB" alt="Typing SVG" />
-  </a>
-</div>
-
-
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1000&pause=400&color=FF6A00&center=true&vCenter=true&width=750&lines=ADWAITH+M+KRISHNA;Full+Stack+Developer;MERN+Stack+Specialist;ADWAITH+M+KRISHNA;MERN+Stack+%7C+HTML+CSS+JS+Node+Express+MongoDB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1800&pause=400&color=FF6A00&center=true&vCenter=true&width=750&lines=ADWAITH+M+KRISHNAN;MERN+Stack+%7C+HTML+CSS+JS+Node+Express+MongoDB;Full-Stack+Developer+%7C+Web+%26+Backend+Builder;ADWAITH+M+KRISHNAN" alt="Typing SVG" />
   </a>
 </div>
 
+---
 
-
-### 👋 About Me
+## 👋 About Me
 
 I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step toward becoming a Full-Stack Developer while working on web basics, backend workflows, and structured study notes. *Facta non verba.* — Building strong foundations in web development, full-stack technologies, and clean daily coding habits.
 
 ---
 
-### 🚀 What I'm Working On
+## 🚀 What I'm Working On
 
 * 🌐 **Frontend & UI Basics:** Clean layouts, responsive pages, and UI using HTML, CSS, Bootstrap, JS, and jQuery.
 * ⚙️ **Backend & Database:** Server logic, routing, templates, and DB operations with Node.js, Express.js, Handlebars (`hbs`), and MongoDB.
 * 📘 **Core Coding & Computing Book:** Practicing foundational programming in C and maintaining structured notes in my Computing Book.
 
-
 ---
 
-### 🌱 Currently Learning
+## 🌱 Currently Learning
 
 * 🧩 **MERN & Full-Stack Foundations:** Strengthening JavaScript, Node.js, Express.js, Handlebars, and MongoDB on the way to React.
 * 💻 **Programming Basics & Computing Book:** Practicing C fundamentals and documenting clear concepts in my Computing Book.
-* 🔀 **Version Control & Workflows:** Regular commits and workflow practice on Git, GitHub, and GitLab.
+* 🔄 **Version Control & Workflows:** Regular commits and workflow practice on Git, GitHub, and GitLab.
 
 ---
 
-### 🤝 Let's Collaborate
+## 🤝 Let's Collaborate
 
 * 🌐 **Web Development Practice:** Beginner-friendly HTML, CSS, JavaScript, and Node.js/Express learning projects.
 * 📝 **Coding & Study:** Sharing study notes, practicing basics, and learning together.
-* 📂 **Starter Repositories:** Simple web and backend practice builds.
+* 📦 **Starter Repositories:** Simple web and backend practice builds.
 
 ---
-
-### 🛠️ Skills & Technologies
 
 ## 🛠️ Tech Stacks
 
@@ -63,19 +54,6 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
 
 ---
 
-## 📊 GitHub Stats & Most Used Languages
-
-<p align="left">
-  <a href="https://github.com/DetonatedSky0722">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=DetonatedSky0722&show_icons=true&theme=dark" alt="DetonatedSky0722's GitHub Stats" />
-  </a>
-  <a href="https://github.com/DetonatedSky0722">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DetonatedSky0722&layout=compact&theme=dark" alt="Most UsLanguages"/>
-  </a>
-</p>
-
-
-
 ## 💻 LeetCode
 
 <a href="https://leetcode.com/u/detonatedsky0722/" target="_blank">
@@ -90,4 +68,3 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nondual_terminator)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DetonatedSky0722)
-
