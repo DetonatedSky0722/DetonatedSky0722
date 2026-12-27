@@ -70,7 +70,7 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
     <img height="180" src="https://github-readme-stats.vercel.app/api?username=DetonatedSky0722&show_icons=true&theme=dark" alt="DetonatedSky0722's GitHub Stats" />
   </a>
   <a href="https://github.com/DetonatedSky0722">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DetonatedSky0722&layout=compact&theme=dark" alt="Most Used Languages" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DetonatedSky0722&layout=compact&theme=dark" alt="Most UsLanguages"/>
   </a>
 </p>
 
