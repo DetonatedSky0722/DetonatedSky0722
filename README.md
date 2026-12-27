@@ -45,6 +45,8 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
 
 ### 🛠️ Skills & Technologies
 
+## 🛠️ Tech Stacks
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
@@ -52,25 +54,40 @@ I'm **ADWAITH M KRISHNAN**, based in Kochi, Kerala, learning coding step by step
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Handlebars.js](https://img.shields.io/badge/Handlebars.js-000000?style=for-the-badge&logo=handlebarsdotjs&logoColor=white)
+![Handlebars.js](https://img.shields.io/badge/Handlebars.js-F0772B?style=for-the-badge&logo=handlebarsdotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+
+---
+
+## 📊 GitHub Stats & Most Used Languages
+
+<p align="left">
+  <a href="https://github.com/DetonatedSky0722">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=DetonatedSky0722&show_icons=true&theme=dark" alt="DetonatedSky0722's GitHub Stats" />
+  </a>
+  <a href="https://github.com/DetonatedSky0722">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DetonatedSky0722&layout=compact&theme=dark" alt="Most Used Languages" />
+  </a>
+</p>
+
+---
+
+## 💻 LeetCode
+
 <a href="https://leetcode.com/u/detonatedsky0722/" target="_blank">
   <img src="https://leetcard.jacoblin.cool/detonatedsky0722?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
 </a>
 
+---
 
-### 📊 GitHub Stats & Most Used Languages
+## 🔗 Connect With Me
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DetonatedSky0722&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DetonatedSky0722&layout=compact&theme=dark)
- 🔗 Connect With Me
-
-[![Instagram](https://img.shields.io/badge/Instagram-nondual__terminator-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nondual_terminator/)
-
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Detonated_sky)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drakvalhublogistics)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nondual_terminator/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nondual_terminator)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DetonatedSky0722)
 
